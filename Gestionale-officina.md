@@ -1,4 +1,3 @@
-# Gestionale Officina
 ## Introduzione
 Software che permette al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
 
