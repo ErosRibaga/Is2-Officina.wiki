@@ -1,7 +1,6 @@
 # Gestionale Officina
 ## Introduzione
-### Project idea
-Software che permetta al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
+Software che permette al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
 
 ### Membri: 
  - Eros Ribaga eros.ribaga@studenti.unitn.it (ErosRibaga)
