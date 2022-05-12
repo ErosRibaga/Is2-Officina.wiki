@@ -1,5 +1,5 @@
 # Gestionale Officina
-###Project idea
+### Project idea
 Software che permetta al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
 
 ### Membri: 
