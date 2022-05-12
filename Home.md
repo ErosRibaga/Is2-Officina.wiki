@@ -1,8 +1,8 @@
-Project: Gestionale Officina
+# Gestionale Officina
 
 Members: 
  - Eros Ribaga (ErosRibaga)
  - Roberto Cobbe (robertocobbe)
  - Pierre Folgarait (PrNotGood)
 
-#Sprint 1
+## Sprint #1
