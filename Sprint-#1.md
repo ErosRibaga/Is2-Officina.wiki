@@ -3,7 +3,7 @@ Creare uno scheletro del sito, con un’interfaccia grafica basilare e le pagine
 
 ### Sprint Planning 
 Durante lo sprint planning abbiamo deciso il goal, e ultimato lo sprint backlog.
-La divisione delle user stories in task, con la relativa stima delle ore che servono per portarle a termine, sono state la cosa più complicata da analizzare, perchè non abbiamo abbastanza esperienza con gli strumenti che andremo ad utilizzare e nemmeno con questa struttura di suddivisione del lavoro.
+La divisione delle user stories in task, con la relativa stima delle ore che servono per portarle a termine, sono state la cosa più complicata da analizzare, perchè non abbiamo alcuna esperienza con gli strumenti che andremo ad utilizzare e nemmeno con questa tipologia di suddivisione del lavoro.
 
 ### Test cases (Inserire link allo spreadsheet dei test cases per lo sprint)
 
