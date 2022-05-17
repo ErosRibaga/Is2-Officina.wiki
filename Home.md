@@ -10,10 +10,17 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
 ## Generale
 - Organizzazione Repository (Commentare organizzazione del repo, ad es: cartelle principali)
 - Strategia di Branching (indicare quale strategia è stata adottata dal team nello sviluppo sw. Evitare “Master only strategy”)
-- Product backlog: 
 
+### Definition of done
+- Codice ben commentato
+- Codice leggibile, ordinato e formattato correttamente
+- Codice che è stato testato per trovare bug, glitch e vulnerabilità (e non mostra la presenza di nessuni di questi)
+- Codice visto/revisionato da un’altro membro del gruppo
+- Documentazione scritta e revisionata
+- Le modifiche effettuate al codice sono accuratamente descritte nel momento del commit su github
+
+### Product backlog: 
 <table>
-<thead>
   <tr>
    <td>ID
    </td>
@@ -28,8 +35,6 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    <td>ESTIMATE
    </td>
   </tr>
-</thead>
-<tbody>
   <tr>
    <td>1
    </td>
@@ -67,7 +72,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
    <td>Dalla pagina "Impostazione utente", clickando il pulsante "Logout", il mio account verrà disconnesso dal dispositivo e verrò rediretto alla pagina iniziale di Login
    </td>
-   <td>180
+   <td>210
    </td>
    <td>1
    </td>
@@ -75,9 +80,51 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
   <tr>
    <td>4
    </td>
-   <td>Sign in
+   <td>Lista utenti - amministratore
    </td>
-   <td>Come amministratore voglio poter creare un account dipendente per accedere alle funzionalità del sito
+   <td>Come aministratore voglio poter visualizzare tutta la lista degli utenti creati nel gestionale, così da poter vedere quante persone lavorano attualmente nell'officina e organizzarle al meglio
+   </td>
+   <td>Nella pagina "Utenti" verrà mostrata una lista contente tutti gli utenti che sono stati creati nel gestionale
+   </td>
+   <td>180
+   </td>
+   <td>5
+   </td>
+  </tr>
+  <tr>
+   <td>5
+   </td>
+   <td>Elimina utente
+   </td>
+   <td>Come amministratore voglio poter eliminare il profilo di qualsiasi dipendente, in caso abbia creato l'utente di un dipendente prima che iniziasse a lavorare con noi, ma che poi non si è mai presentato
+   </td>
+   <td>Dalla pagina "Modifica utente", clickando il pulsante "Elimina utente", una finestra di dialogo comparirà per richiedere la conferma dell'eliminazione, cioè chiedendo di inserire il nome completo del dipendente e clickare "Conferma". Fatto ciò l'utente sarà eliminato e verrò rediretto alla pagina "Utenti"
+   </td>
+   <td>200
+   </td>
+   <td>8
+   </td>
+  </tr>
+  <tr>
+   <td>6
+   </td>
+   <td>Modifica utente
+   </td>
+   <td>Come amministratore voglio poter modificare le informazioni riguardanti il mio profilo o quello dei dipendenti, in caso abbia sbagliato ad inserirne qualcuna
+   </td>
+   <td>Dalla pagina "Utenti", selezionando un utente (clickando su di esso), e clickando il tasto "Modifica utente", verrò reindirizzato alla pagina "Modifica utente" in cui saranno presenti i dettagli del cliente che potremmo modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Utenti"
+   </td>
+   <td>190
+   </td>
+   <td>2
+   </td>
+  </tr>
+  <tr>
+   <td>7
+   </td>
+   <td>Crea utente
+   </td>
+   <td>Come amministratore voglio poter creare un account dipendente per far accedere i dipendenti alle funzionalità del sito
    </td>
    <td>Dalla pagina "Impostazione utente", clickando il pulsante "Crea utente", disponibile solo per account amministratore, si verrà ricondotti ad una pagina in cui inserire tutti i dati del dipendente che si vuole aggiungere (nome, cognome, codice fiscale etc), a fondo pagina ci sarà un pulsante "Crea utente", che genererà l'utente in questione e ci riporterà alla pagina "Impostazioni Utente"
    </td>
@@ -87,7 +134,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>5
+   <td>8
    </td>
    <td>Lista dei clienti
    </td>
@@ -101,7 +148,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>6
+   <td>9
    </td>
    <td>Lista delle auto
    </td>
@@ -115,11 +162,11 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>7
+   <td>10
    </td>
    <td>Agenda
    </td>
-   <td>Come amministratore voglio conoscere quanto tempo servirà per completare le operazioni su ogni auto per poter organizzare meglio il lavoro
+   <td>Come utente voglio conoscere quanto tempo servirà per completare le operazioni su ogni auto per poter organizzare meglio il lavoro
    </td>
    <td>Nella pagina "Agenda" verrà mostrato un calendario contenente tutte le operazioni precedentemente pianificate da uno o più amministratori, ogni operazione avrà un colore differente a seconda del dipendente a cui è stata assegnata
    </td>
@@ -129,13 +176,13 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>8
+   <td>11
    </td>
    <td>Elimina riparazione
    </td>
    <td>Come amministratore voglio poter eliminare una riparazione dalla lista in caso quella riparazione non debba più essere effettuata
    </td>
-   <td>Dalla pagina "Le tue riparazioni", con un account amministratore, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Elimina operazione", cancellarla dalla lista delle operazioni
+   <td>Dalla pagina "Agenda", con un account amministratore, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Elimina operazione", cancellarla dalla lista delle operazioni
    </td>
    <td>90
    </td>
@@ -143,13 +190,13 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>9
+   <td>12
    </td>
    <td>Modifica riparazione
    </td>
    <td>Come amministratore voglio poter modificare un'operazione aggiunta alla lista, in caso abbia sbagliato a scriverne la descrizione o abbia capito male in cosa consisteva la riparazione
    </td>
-   <td>Dalla pagina "Le tue riparazioni", se fatto l'accesso con un account admin, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Modifica operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti tutti i dati dell'operazione in questione e sarà possibile modificarli, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Le tue operazioni"
+   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Modifica operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti tutti i dati dell'operazione in questione e sarà possibile modificarli, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Le tue operazioni"
    </td>
    <td>80
    </td>
@@ -157,13 +204,13 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>10
+   <td>13
    </td>
    <td>Aggiunta riparazione
    </td>
    <td>Come amministratore voglio poter aggiungere operazioni da fare alla mia agenda così da poter organizzare il lavoro mio e dei miei dipendenti
    </td>
-   <td>Dalla pagina "Le tue riparazioni", se fatto l'accesso con un account admin, clickando il pulsante "Aggiungi Operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti dei campi vuoti, da riempire con i dettagli dell'operazione che si vuole aggiungere (macchina, dipendente che prenderà in carico l'operazione, etc), una volta terminato, premendo il tasto "Aggiungi operazione", questa verrà aggiunta e si verrà riportati alla pagina "Le tue operazioni"
+   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, clickando il pulsante "Aggiungi Operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti dei campi vuoti, da riempire con i dettagli dell'operazione che si vuole aggiungere (macchina, dipendente che prenderà in carico l'operazione, etc), una volta terminato, premendo il tasto "Aggiungi operazione", questa verrà aggiunta e si verrà riportati alla pagina "Le tue operazioni"
    </td>
    <td>30
    </td>
@@ -171,7 +218,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>11
+   <td>14
    </td>
    <td>Cronologia riparazioni - admin
    </td>
@@ -185,7 +232,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>12
+   <td>15
    </td>
    <td>Cronologia riparazioni - dipendente
    </td>
@@ -199,7 +246,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>13
+   <td>16
    </td>
    <td>Elimina cliente
    </td>
@@ -213,13 +260,13 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>14
+   <td>17
    </td>
    <td>Modifica cliente
    </td>
    <td>Come amministratore voglio poter modificare un cliente aggiunto alla lista, in caso abbia sbagliato ad inserirne il nome, il cognome, o qualsiasi altro dato
    </td>
-   <td>Dalla pagina "Clienti", con un account amministratore, selezionando un cliente (clickando su di esso), clickando il tasto "Modifica cliente", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del cliente che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verrano salvate e si verrà riportati alla pagina "Clienti"
+   <td>Dalla pagina "Clienti", con un account amministratore, selezionando un cliente (clickando su di esso), clickando il tasto "Modifica cliente", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del cliente che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Clienti"
    </td>
    <td>100
    </td>
@@ -227,7 +274,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>15
+   <td>18
    </td>
    <td>Aggiunta cliente
    </td>
@@ -241,13 +288,27 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>16
+   <td>19
    </td>
-   <td>Lista riparazioni
+   <td>Lista riparazioni - dipendente
    </td>
    <td>Come dipendente voglio poter visualizzare le riparazioni che mi sono state fissate, così da poter fare il mio lavoro senza dover chiedere ad altre persone e rallentare l'azienda
    </td>
    <td>Dalla pagina "Agenda", si vedrà una lista di operazioni assegnate al singolo dipendente, con i relativi dettagli, quali tipo di operazione, durata prevista, ora di inizio etc. in un menu a tendina laterale
+   </td>
+   <td>25
+   </td>
+   <td>5
+   </td>
+  </tr>
+  <tr>
+   <td>20
+   </td>
+   <td>Lista riparazioni - amministratore
+   </td>
+   <td>Come amministratore voglio poter visualizzare tutte le riparazioni fissate, così da poter organizzare il lavoro dei dipendenti in modo ottimale
+   </td>
+   <td>Dalla pagina "Agenda", si vedrà una lista di tutte operazioni assegnate ai dipendenti, con i relativi dettagli, quali tipo di operazione, durata prevista, ora di inizio etc. in un menù a tendina laterale
    </td>
    <td>20
    </td>
@@ -255,13 +316,13 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>17
+   <td>21
    </td>
    <td>Modifica auto
    </td>
    <td>Come amministratore voglio poter modificare un'auto aggiunta alla lista in caso abbia sbagliato a scriverne la targa, o qualsiasi altro elemento descrittivo associato ad essa
    </td>
-   <td>Dalla pagina "Auto", con un account amministratore, clickando su un'auto, clickando il tasto "Modifica", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del'auto che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verrano salvate e si verrà riportati alla pagina "Auto"
+   <td>Dalla pagina "Auto", con un account amministratore, clickando su un'auto, clickando il tasto "Modifica", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del'auto che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Auto"
    </td>
    <td>120
    </td>
@@ -269,7 +330,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>18
+   <td>22
    </td>
    <td>Elimina auto
    </td>
@@ -283,7 +344,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
   <tr>
-   <td>19
+   <td>23
    </td>
    <td>Aggiunta auto
    </td>
@@ -296,8 +357,77 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    <td>8
    </td>
   </tr>
-</tbody>
+  <tr>
+   <td>24
+   </td>
+   <td>Termina operazione
+   </td>
+   <td>Come utente voglio poter dichiarare se un'operazione è stata completata, in modo da comunicare se un'operazione è finita prima del tempo stabilito e ricordarmi quali operazioni sono completate e di non cercare di rifarle per sbaglio
+   </td>
+   <td>Nella pagina "Agenda", clickando su un'operazione e clickando il tasto "Termina", la durata di questa operazione sarà modificata e visibile sull'agenda, e sarà contrassegnata come finita
+   </td>
+   <td>95
+   </td>
+   <td>8
+   </td>
+  </tr>
+  <tr>
+   <td>25
+   </td>
+   <td>Visualizza commento operazione - amministratore
+   </td>
+   <td>Come amministratore voglio poter visualizzare i commenti aggiunti da me o dai miei dipendenti per sapere di informazioni importanti riguardo alle operazioni
+   </td>
+   <td>Nella pagina "Agenda", se fatto accesso con account amministratore, clickando su una riparazione qualsiasi nella "Lista riparazioni" su una riparazione all'interno del calendario, comparirà una lista di commenti con i relativi autori
+   </td>
+   <td>240
+   </td>
+   <td>3
+   </td>
+  </tr>
+  <tr>
+   <td>26
+   </td>
+   <td>Visualizza commento operazione - dipendente
+   </td>
+   <td>Come dipendente voglio poter visualizzare i commenti aggiunti da me o dall'amministratore riguardo le mie operazioni per vedere se ci sono informazioni che dovrei sapere
+   </td>
+   <td>Nella pagina "Agenda", se fatto accesso con account dipendente, clickando su una riparazione a noi assegnata nella "Lista riparazioni" su una riparazione all'interno del calendario, comparirà una lista di commenti con i relativi autori
+   </td>
+   <td>250
+   </td>
+   <td>3
+   </td>
+  </tr>
+  <tr>
+   <td>27
+   </td>
+   <td>Aggiungi Commento operazione - amministratore
+   </td>
+   <td>Come amministratore, voglio poter aggiungere dei commenti o delle note a qualsiasi operazione per comunicare al dipendente che deve eseguirla se c'è qualche dettaglio che deve sapere prima di iniziare a lavorare.
+   </td>
+   <td>Nella pagina "Agenda", se fatto accesso con account amministratore, clickando su una riparazione qualsiasi nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finestra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
+   </td>
+   <td>220
+   </td>
+   <td>5
+   </td>
+  </tr>
+  <tr>
+   <td>28
+   </td>
+   <td>Aggiungi Commento operazione - dipendente
+   </td>
+   <td>Come dipendente, voglio poter aggiungere dei commenti o delle note ad una mia operazione per utilizzarli come dei post-it, in questo modo posso scrivere qualsiasi cosa mi serva ricordarmi per completare quell'operazione.
+   </td>
+   <td>Nella pagina "Agenda", se fatto accesso con account dipendente, clickando su una riparazione a noi assegnata nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finestra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
+   </td>
+   <td>230
+   </td>
+   <td>5
+   </td>
+  </tr>
 </table>
 
-- Definizione di “Done” (riportare la definizione di “done” adottata dal team)
+
 
