@@ -8,8 +8,16 @@
 Software che permette al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
 
 ## Generale
-- Organizzazione Repository (Commentare organizzazione del repo, ad es: cartelle principali)
-- Strategia di Branching (indicare quale strategia è stata adottata dal team nello sviluppo sw. Evitare “Master only strategy”)
+### Organizzazione Repository 
+Cartelle principali:
+- app(contiene il codice riguardante l'API) 
+  - models (contiene i modelli descritti utilizzando mongoose)
+- frontend (contiente il codice riguardante l'UI e la connessione all'API)
+  - js
+  - css
+
+### Strategia di Branching 
+Gitflow Workflow
 
 ### Definition of done
 - Codice ben commentato
@@ -428,6 +436,3 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
    </td>
   </tr>
 </table>
-
-
-
