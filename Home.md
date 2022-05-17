@@ -10,7 +10,7 @@ Software che permette al proprietario di un’officina e ai suoi dipendenti di o
 ## Generale
 ### Organizzazione Repository 
 Cartelle principali:
-- app(contiene il codice riguardante l'API) 
+- app (contiene il codice riguardante l'API) 
   - models (contiene i modelli descritti utilizzando mongoose)
 - frontend (contiente il codice riguardante l'UI e la connessione all'API)
   - js
