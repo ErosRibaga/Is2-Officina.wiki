@@ -10,6 +10,8 @@ Abbiamo inoltre deciso alcuni **standard** da implementare nel nostro codice:
 - nomi dei file in inglese
 - nomi delle variabili in inglese
 - url api in inglese
+- nomi delle collezioni in mongodb in minuscolo e inglese al plurale
+- nomi dei campi minuscoli e in inglese
 
 ### Test cases (Inserire link allo spreadsheet dei test cases per lo sprint)
 
