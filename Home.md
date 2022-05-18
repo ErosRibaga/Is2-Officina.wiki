@@ -17,7 +17,7 @@ Cartelle principali:
   - css
 
 ### Strategia di Branching 
-Gitflow Workflow
+Git Feature Branch Workflow
 
 ### Definition of done
 - Codice ben commentato
