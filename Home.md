@@ -97,7 +97,7 @@ Git Feature Branch Workflow
    </td>
    <td>Nella pagina "Utenti" verrà mostrata una lista contente tutti gli utenti che sono stati creati nel gestionale
    </td>
-   <td>180
+   <td>45
    </td>
    <td>5
    </td>
@@ -153,7 +153,7 @@ Git Feature Branch Workflow
    </td>
    <td>Nella pagina "Clienti" verrà mostrata una lista contenente tutti i clienti aggiunti in precedenza da un amministratore
    </td>
-   <td>40
+   <td>30
    </td>
    <td>5
    </td>
@@ -167,7 +167,7 @@ Git Feature Branch Workflow
    </td>
    <td>Nella pagina "Auto" verrà mostrata una lista contenente tutte le auto aggiunte in precedenza da un amministratore
    </td>
-   <td>50
+   <td>40
    </td>
    <td>8
    </td>
@@ -177,9 +177,9 @@ Git Feature Branch Workflow
    </td>
    <td>Agenda
    </td>
-   <td>Come utente voglio conoscere quanto tempo servirà per completare le operazioni su ogni auto per poter organizzare meglio il lavoro
+   <td>Come utente voglio conoscere quanto tempo servirà per completare le riparazioni su ogni auto per poter organizzare meglio il lavoro
    </td>
-   <td>Nella pagina "Agenda" verrà mostrato un calendario contenente tutte le operazioni precedentemente pianificate da uno o più amministratori, ogni operazione avrà un colore differente a seconda del dipendente a cui è stata assegnata
+   <td>Nella pagina "Agenda" verrà mostrato un calendario contenente tutte le riparazioni precedentemente pianificate da uno o più amministratori, ogni riparazione avrà un colore differente a seconda del dipendente a cui è stata assegnata
    </td>
    <td>10
    </td>
@@ -193,7 +193,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come amministratore voglio poter eliminare una riparazione dalla lista in caso quella riparazione non debba più essere effettuata
    </td>
-   <td>Dalla pagina "Agenda", con un account amministratore, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Elimina operazione", cancellarla dalla lista delle operazioni
+   <td>Dalla pagina "Agenda", con un account amministratore, selezionando una riparazione (clickando su di essa), sarà possibile, clickando il tasto "Elimina riparazione", cancellarla dalla lista delle riparazioni
    </td>
    <td>90
    </td>
@@ -205,9 +205,9 @@ Git Feature Branch Workflow
    </td>
    <td>Modifica riparazione
    </td>
-   <td>Come amministratore voglio poter modificare un'operazione aggiunta alla lista, in caso abbia sbagliato a scriverne la descrizione o abbia capito male in cosa consisteva la riparazione
+   <td>Come amministratore voglio poter modificare una riparazione aggiunta alla lista, in caso abbia sbagliato a scriverne la descrizione o abbia capito male in cosa consisteva la riparazione
    </td>
-   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, selezionando un'operazione (clickando su di essa), sarà possibile, clickando il tasto "Modifica operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti tutti i dati dell'operazione in questione e sarà possibile modificarli, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Le tue operazioni"
+   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, selezionando una riparazione (clickando su di essa), sarà possibile, clickando il tasto "Modifica riparazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti tutti i dati della riparazione in questione e sarà possibile modificarli, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Le tue riparazioni"
    </td>
    <td>80
    </td>
@@ -219,11 +219,11 @@ Git Feature Branch Workflow
    </td>
    <td>Aggiunta riparazione
    </td>
-   <td>Come amministratore voglio poter aggiungere operazioni da fare alla mia agenda così da poter organizzare il lavoro mio e dei miei dipendenti
+   <td>Come amministratore voglio poter aggiungere riparazioni da fare alla mia agenda così da poter organizzare il lavoro mio e dei miei dipendenti
    </td>
-   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, clickando il pulsante "Aggiungi Operazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti dei campi vuoti, da riempire con i dettagli dell'operazione che si vuole aggiungere (macchina, dipendente che prenderà in carico l'operazione, etc), una volta terminato, premendo il tasto "Aggiungi operazione", questa verrà aggiunta e si verrà riportati alla pagina "Le tue operazioni"
+   <td>Dalla pagina "Agenda", se fatto l'accesso con un account admin, clickando il pulsante "Aggiungi riparazione", si verrà ricondotti in un'altra scheda, nella quale saranno presenti dei campi vuoti, da riempire con i dettagli della riparazione che si vuole aggiungere (macchina, dipendente che prenderà in carico la riparazione, etc), una volta terminato, premendo il tasto "Aggiungi riparazione", questa verrà aggiunta e si verrà riportati alla pagina "Le tue riparazioni"
    </td>
-   <td>30
+   <td>50
    </td>
    <td>8
    </td>
@@ -233,9 +233,9 @@ Git Feature Branch Workflow
    </td>
    <td>Cronologia riparazioni - admin
    </td>
-   <td>Come amministratore voglio poter vedere la cronologia di tutte le operazioni completate sulle auto per poter controllare interventi fatti precedentemente, in caso di controversie
+   <td>Come amministratore voglio poter vedere la cronologia di tutte le riparazioni completate sulle auto per poter controllare interventi fatti precedentemente, in caso di controversie
    </td>
-   <td>Dalla pagina "Cronologia riparazioni", se fatto l'accesso con un account admin, verremo portati ad una pagina in cui sarà presente una lista di tutte le operazioni fatte con rispettivi dettagli.
+   <td>Dalla pagina "Cronologia riparazioni", se fatto l'accesso con un account admin, verremo portati ad una pagina in cui sarà presente una lista di tutte le riparazioni fatte con rispettivi dettagli.
    </td>
    <td>140
    </td>
@@ -247,9 +247,9 @@ Git Feature Branch Workflow
    </td>
    <td>Cronologia riparazioni - dipendente
    </td>
-   <td>Come dipendente voglio poter vedere la cronologia delle operazioni completate da me sulle auto per poter controllare interventi fatti precedentemente, nel caso il mio capo mi domandi informazioni a riguardo, o per una mia curiostà personale
+   <td>Come dipendente voglio poter vedere la cronologia delle riparazioni completate da me sulle auto per poter controllare interventi fatti precedentemente, nel caso il mio capo mi domandi informazioni a riguardo, o per una mia curiostà personale
    </td>
-   <td>Dalla pagina "Cronologia riparazioni", se fatto l'accesso con un account dipendente, sarà possibile visualizzare solo la cronologlia delle proprie operazioni.
+   <td>Dalla pagina "Cronologia riparazioni", se fatto l'accesso con un account dipendente, sarà possibile visualizzare solo la cronologlia delle proprie riparazioni.
    </td>
    <td>145
    </td>
@@ -277,7 +277,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come amministratore voglio poter modificare un cliente aggiunto alla lista, in caso abbia sbagliato ad inserirne il nome, il cognome, o qualsiasi altro dato
    </td>
-   <td>Dalla pagina "Clienti", con un account amministratore, selezionando un cliente (clickando su di esso), clickando il tasto "Modifica cliente", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del cliente che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Clienti"
+   <td>Dalla pagina "Clienti", con un account amministratore, selezionando un cliente (clickando su di esso), clickando il tasto "Modifica cliente", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del cliente che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verrano salvate e si verrà riportati alla pagina "Clienti"
    </td>
    <td>100
    </td>
@@ -305,7 +305,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come dipendente voglio poter visualizzare le riparazioni che mi sono state fissate, così da poter fare il mio lavoro senza dover chiedere ad altre persone e rallentare l'azienda
    </td>
-   <td>Dalla pagina "Agenda", si vedrà una lista di operazioni assegnate al singolo dipendente, con i relativi dettagli, quali tipo di operazione, durata prevista, ora di inizio etc. in un menu a tendina laterale
+   <td>Dalla pagina "Agenda", si vedrà una lista di riparazioni assegnate al singolo dipendente, con i relativi dettagli, quali tipo di riparazione, durata prevista, ora di inizio etc. in un menu a tendina laterale
    </td>
    <td>25
    </td>
@@ -319,7 +319,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come amministratore voglio poter visualizzare tutte le riparazioni fissate, così da poter organizzare il lavoro dei dipendenti in modo ottimale
    </td>
-   <td>Dalla pagina "Agenda", si vedrà una lista di tutte operazioni assegnate ai dipendenti, con i relativi dettagli, quali tipo di operazione, durata prevista, ora di inizio etc. in un menù a tendina laterale
+   <td>Dalla pagina "Agenda", si vedrà una lista di tutte riparazioni assegnate ai dipendenti, con i relativi dettagli, quali tipo di riparazione, durata prevista, ora di inizio etc. in un menu a tendina laterale
    </td>
    <td>20
    </td>
@@ -333,7 +333,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come amministratore voglio poter modificare un'auto aggiunta alla lista in caso abbia sbagliato a scriverne la targa, o qualsiasi altro elemento descrittivo associato ad essa
    </td>
-   <td>Dalla pagina "Auto", con un account amministratore, clickando su un'auto, clickando il tasto "Modifica", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del'auto che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verranno salvate e si verrà riportati alla pagina "Auto"
+   <td>Dalla pagina "Auto", con un account amministratore, clickando su un'auto, clickando il tasto "Modifica", si verrà portati ad un'altra pagina in cui saranno presenti i dettagli del'auto che potremmo andare a modificare, una volta terminato, premendo il tasto "Salva modifiche", queste verrano salvate e si verrà riportati alla pagina "Auto"
    </td>
    <td>120
    </td>
@@ -361,7 +361,7 @@ Git Feature Branch Workflow
    </td>
    <td>Come amministratore voglio poter aggiungere auto nella lista delle macchine riparate o in riparazione, per tenere traccia di tutte le macchine riparate nell'officina per motivi logistici o in caso di controversie
    </td>
-   <td>Nella pagina "Auto" o "Aggiungi operazione", con un account amministratore, clickando il pulsante aggiungi auto, si verrà ricondotti ad un'altra scheda, nella quale sarà possibile inserire tutti i dati riguardanti l'auto da aggiungere (targa, proprietario, etc.). Una volta terminato l'inserimento dei dati, clickando il tasto "Aggiungi auto", quest'ultima verrà creata e inserita nella lista delle auto
+   <td>Nella pagina "Auto" o "Aggiungi riparazione", con un account amministratore, clickando il pulsante aggiungi auto, si verrà ricondotti ad un'altra scheda, nella quale sarà possibile inserire tutti i dati riguardanti l'auto da aggiungere (targa, proprietario, etc.). Una volta terminato l'inserimento dei dati, clickando il tasto "Aggiungi auto", quest'ultima verrà creata e inserita nella lista delle auto
    </td>
    <td>70
    </td>
@@ -371,11 +371,11 @@ Git Feature Branch Workflow
   <tr>
    <td>24
    </td>
-   <td>Termina operazione
+   <td>Termina riparazione
    </td>
-   <td>Come utente voglio poter dichiarare se un'operazione è stata completata, in modo da comunicare se un'operazione è finita prima del tempo stabilito e ricordarmi quali operazioni sono completate e di non cercare di rifarle per sbaglio
+   <td>Come utente voglio poter dichiarare se una riparazione è stata completata, in modo da comunicare se una riparazione è finita prima del tempo stabilito e ricordarmi quali riparazioni sono completate e di non cercare di rifarle per sbaglio
    </td>
-   <td>Nella pagina "Agenda", clickando su un'operazione e clickando il tasto "Termina", la durata di questa operazione sarà modificata e visibile sull'agenda, e sarà contrassegnata come finita
+   <td>Nella pagina "Agenda", clickando su una riparazione e clickando il tasto "Termina", la durata di questa riparazione sarà modificata e visibile sull'agenda, e sarà contrassegnata come finita
    </td>
    <td>95
    </td>
@@ -385,9 +385,9 @@ Git Feature Branch Workflow
   <tr>
    <td>25
    </td>
-   <td>Visualizza commento operazione - amministratore
+   <td>Visualizza commento riparazione - amministratore
    </td>
-   <td>Come amministratore voglio poter visualizzare i commenti aggiunti da me o dai miei dipendenti per sapere di informazioni importanti riguardo alle operazioni
+   <td>Come amministratore voglio poter visualizzare i commenti aggiunti da me o dai miei dipendenti per sapere di informazioni importanti riguardo alle riparazioni
    </td>
    <td>Nella pagina "Agenda", se fatto accesso con account amministratore, clickando su una riparazione qualsiasi nella "Lista riparazioni" su una riparazione all'interno del calendario, comparirà una lista di commenti con i relativi autori
    </td>
@@ -399,9 +399,9 @@ Git Feature Branch Workflow
   <tr>
    <td>26
    </td>
-   <td>Visualizza commento operazione - dipendente
+   <td>Visualizza commento riparazione - dipendente
    </td>
-   <td>Come dipendente voglio poter visualizzare i commenti aggiunti da me o dall'amministratore riguardo le mie operazioni per vedere se ci sono informazioni che dovrei sapere
+   <td>Come dipendente voglio poter visualizzare i commenti aggiunti da me o dall'amministratore riguardo le mie riparazioni per vedere se ci sono informazioni che dovrei sapere
    </td>
    <td>Nella pagina "Agenda", se fatto accesso con account dipendente, clickando su una riparazione a noi assegnata nella "Lista riparazioni" su una riparazione all'interno del calendario, comparirà una lista di commenti con i relativi autori
    </td>
@@ -413,11 +413,11 @@ Git Feature Branch Workflow
   <tr>
    <td>27
    </td>
-   <td>Aggiungi Commento operazione - amministratore
+   <td>Aggiungi Commento riparazione - amministratore
    </td>
-   <td>Come amministratore, voglio poter aggiungere dei commenti o delle note a qualsiasi operazione per comunicare al dipendente che deve eseguirla se c'è qualche dettaglio che deve sapere prima di iniziare a lavorare.
+   <td>Come amministratore, voglio poter aggiungere dei commenti o delle note a qualsiasi riparazione per comunicare al dipendente che deve eseguirla se c'è qualche dettaglio che deve sapere prima di iniziare a lavorare.
    </td>
-   <td>Nella pagina "Agenda", se fatto accesso con account amministratore, clickando su una riparazione qualsiasi nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finestra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
+   <td>Nella pagina "Agenda", se fatto accesso con account amministratore, clickando su una riparazione qualsiasi nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finistra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
    </td>
    <td>220
    </td>
@@ -427,11 +427,11 @@ Git Feature Branch Workflow
   <tr>
    <td>28
    </td>
-   <td>Aggiungi Commento operazione - dipendente
+   <td>Aggiungi Commento riparazione - dipendente
    </td>
-   <td>Come dipendente, voglio poter aggiungere dei commenti o delle note ad una mia operazione per utilizzarli come dei post-it, in questo modo posso scrivere qualsiasi cosa mi serva ricordarmi per completare quell'operazione.
+   <td>Come dipendente, voglio poter aggiungere dei commenti o delle note ad una mia riparazione per utilizzarli come dei post-it, in questo modo posso scrivere qualsiasi cosa mi serva ricordarmi per completare quella riparazione.
    </td>
-   <td>Nella pagina "Agenda", se fatto accesso con account dipendente, clickando su una riparazione a noi assegnata nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finestra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
+   <td>Nella pagina "Agenda", se fatto accesso con account dipendente, clickando su una riparazione a noi assegnata nella "Lista riparazioni" oppure su una riparazione all'interno del calendario, comparirà una finistra di testo nella quale si potrà digitare un testo e, premendo un tasto OK/"spunta", questo verrà aggiunto come commento alla riparazione
    </td>
    <td>230
    </td>
