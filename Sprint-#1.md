@@ -25,10 +25,11 @@ Abbiamo inoltre deciso alcuni **standard** da implementare nel nostro codice:
 - Pagina Operazione: Integrata la visualizzazione dettagliata della singola operazione
 
 **Clienti**:
-Pagina Clienti: Integrata aggiunta (parziale) e rimozione, completata lista dei clienti
+- Pagina Clienti: Integrata aggiunta (parziale) e rimozione, completata lista dei clienti
 
 (mancano i vincoli e controlli sulle aggiunte e sulle modifiche)
 
+**API**:
 Creata una documentazione della parte di API implementata.
 
 ### Product backlog refinement
