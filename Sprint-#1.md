@@ -33,15 +33,16 @@ Creata una documentazione della parte di API implementata.
 
 ### Product backlog refinement
 Aggiunte user story ritenute mancanti nel product backlog consegnato nella milestone #1.
+
 Modificate le Importance, data più importanza alla creazione delle liste rispetto alle altre operazioni.
 
 
 ### Sprint retrospective
-**Cosa ha funzionato**
+#### Cosa ha funzionato
 - La divisione in task, ci ha permesso di concentrarsi ognuno sul proprio lavoro senza compromettere gli avanzamenti altrui, riuscendo inoltre a organizzare meglio il proprio tempo
 - Gli estimate nel product backlog (ottenuti tramite planning poker) si sono rivelati sufficientemente precisi per quanto riguarda il lavoro richiesto da ogni user story
 
-**Problemi**
+#### Problemi
 - Utilizzo di GitHub:
   - sistema di branching poco delineato, che ha creato confusione nello sviluppo del progetto, d’ora in poi faremo un ramo per ogni feature, contenente 
     sia frontend che backend
@@ -51,7 +52,7 @@ Modificate le Importance, data più importanza alla creazione delle liste rispet
     commenti, …) per tutti, questo ha generato difficoltà nell'interpretare codice altrui
 - Stima delle ore per le varie task errata, sottovalutato il tempo richiesto per le varie tasks, il che ha portato a sovrastimare le nostre capacità e a non completare correttamente il piano stimato nello sprint backlog
 
-**Altro**
+#### Altro
 Il daily scrum meeting è stato fatto quasi tutti i giorni ed è stato utile per chiarire e mantenere aggiornati i membri del gruppo su come progredissero gli altri nei loro lavori
 
 Utilizzato la metodologia agile (limitata alle task che abbiamo designato) per ogni feature (Analysis → Design → Coding) e effettuati cambiamenti rapidi nel momento in cui questi si erano visti necessari (struttura del DB, struttura comune delle pagine HTML)
