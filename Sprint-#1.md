@@ -44,8 +44,7 @@ Modificate le Importance, data più importanza alla creazione delle liste rispet
 
 #### Problemi
 - Utilizzo di GitHub:
-  - sistema di branching poco delineato, che ha creato confusione nello sviluppo del progetto, d’ora in poi faremo un ramo per ogni feature, contenente 
-    sia frontend che backend
+  - il sistema di branching er poco delineato, che ha creato confusione nello sviluppo del progetto, d’ora in poi faremo un ramo per ogni feature, contenente sia frontend che backend
   - non è stato ben definito come e quando fare un commit del lavoro svolto
 - Coerenza nello stile dello sviluppo:
   - non è stata decisa in maniera abbastanza esaustiva come organizzare i file del proprio progetto, non è stato adattato uno standard (nomi variabili, 
