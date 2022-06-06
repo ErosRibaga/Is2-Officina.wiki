@@ -25,7 +25,7 @@ Può solamente accedere all’agenda e visualizzare le operazioni a lui assegnat
 - [Heroku](https://is2-officina.herokuapp.com/)
 - [Product Backlog](https://docs.google.com/spreadsheets/d/1Rxgqnzxd16mnJ1sWZQrAiKBwOcGFDVcsiDx-pP-A-rM/edit?usp=sharing)
 - [Test cases]()
-- [Sprint Backlog #1]()
+- [Sprint Backlog #1](https://docs.google.com/spreadsheets/d/1rkIA3ZEr0E3BL5lHKXLemjICcBqCdUW0LpByOqcrnSA/edit?usp=sharing)
 - [Sprint Backlog #2]()
 
 ## Generale
