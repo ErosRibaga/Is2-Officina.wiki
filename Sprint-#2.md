@@ -30,7 +30,7 @@ Così facendo, nel momento in cui dovevamo fare piccole modifiche per permettere
 ## Test cases 
 [Test cases](https://docs.google.com/spreadsheets/d/19MlqyvTLdx1CqUNicrjoSXE3ONaJhCrCiQiiiuMgAec/edit?usp=sharing)
 
-### Sprint review
+## Sprint review
 Con la conclusione del primo sprint pensiamo di aver compreso le capacità del team e crediamo di aver capito quale sia la modalità di branching che ci permette di lavorare più efficacemente.
 Abbiamo migliorato sensibilmente la percezione delle nostre capacità e la nostra abilità nel predire il tempo che verrà richiesto per l’implementazione degli use cases, anche se alla fine di questo sprint abbiamo notato come le ore utilizzate per lo sviluppo, fossero di più di quelle previste.
 
