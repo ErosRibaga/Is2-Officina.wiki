@@ -1,6 +1,6 @@
 # Sprint #2
 ## Goal (Inserire breve descrizione del goal dello sprint)
-Il goal di questo sprint sarà quello di creare una versione funzionante del software, cioè contenente le tutte funzionalità principali che ci permettono di definire questo un prodotto completo:
+Il goal di questo sprint sarà quello di creare una versione funzionante del software, cioè contenente tutte le funzionalità principali che ci permettono di definire questo un prodotto completo:
 - login (e differenziazione delle funzionalità tra account amministratore e account dipendente)
 - logout
 - gestione di inserimento, cancellazione, aggiornamento e recupero dati per:
