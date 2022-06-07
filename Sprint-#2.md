@@ -52,6 +52,6 @@ L’errore più grande che abbiamo commesso è stato il compilare il primo sprin
 
 In aggiunta, più di una volta ci è capitato di considerare una task conclusa, quando poi questa necessitava di ulteriori modifiche (spesso dovute al fatto di dover sistemare dei bug o delle dimenticanze).
 
-#### Propositi per lo Sprint #3
+### Propositi per lo Sprint #3
 Migliorare ulteriormente l’interfaccia grafica, utilizzando vue invece che con html+js.
 Aggiungere la possibilità di commentare le operazioni (per permettere in questo modo una comunicazione tra dipendente e amministratore), inoltre aggiungere la possibilità di segnare come completata un’operazione prima della data di fine prevista.
