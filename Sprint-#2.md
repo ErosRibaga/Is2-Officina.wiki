@@ -1,5 +1,5 @@
 # Sprint #2
-### Goal (Inserire breve descrizione del goal dello sprint)
+## Goal (Inserire breve descrizione del goal dello sprint)
 Il goal di questo sprint sarà quello di creare una versione funzionante del software, cioè contenente le tutte funzionalità principali che ci permettono di definire questo un prodotto completo:
 - login (e differenziazione delle funzionalità tra account amministratore e account dipendente)
 - logout
@@ -14,7 +14,7 @@ Inoltre abbiamo aggiunto qualche funzionalità extra, quali:
 Abbiamo aggiunto la possibilità di effettuare il logout dal sito, per potervi accedere con un altro account o semplicemente proteggere la privacy dell’utente
 
 
-### Sprint Planning 
+## Sprint Planning 
 
 [Sprint backlog #2 + burndown chart](https://docs.google.com/spreadsheets/d/1P7sgF1koZF_ZzCQRpO5zt3x_52IoyU6YtM7V8vO18z0/edit?usp=sharing)
 
@@ -27,14 +27,14 @@ Ora abbiamo preferito fare branch anche meno “importanti”, cioè singoli bra
 Così facendo, nel momento in cui dovevamo fare piccole modifiche per permettere ad un altra funzionalità di venir aggiornata o anche solo creata, potevamo caricare solo lo stretto necessario e farne il merge nel main.
 
 
-### Test cases 
+## Test cases 
 [Test cases](https://docs.google.com/spreadsheets/d/19MlqyvTLdx1CqUNicrjoSXE3ONaJhCrCiQiiiuMgAec/edit?usp=sharing)
 
 ### Sprint review
 Con la conclusione del primo sprint pensiamo di aver compreso le capacità del team e crediamo di aver capito quale sia la modalità di branching che ci permette di lavorare più efficacemente.
 Abbiamo migliorato sensibilmente la percezione delle nostre capacità e la nostra abilità nel predire il tempo che verrà richiesto per l’implementazione degli use cases, anche se alla fine di questo sprint abbiamo notato come le ore utilizzate per lo sviluppo, fossero di più di quelle previste.
 
-### Product backlog refinement 
+## Product backlog refinement 
 Abbiamo deciso di modificare l’importance di alcune user stories, che ci sembravano più importanti di altre durante lo sviluppo del software, infatti alcune funzionalità bloccavano lo sviluppo di altre. Ad esempio l’implementazione delle auto nell’API bloccava lo sviluppo delle operazioni, che possiedono un riferimento all’auto interessata dall’operazione.
 
 Sono state inoltre aggiunte due user stories che secondo noi erano fondamentali, cioè la possibilità di vedere tutte le auto di un cliente, e tutte le operazioni di un utente.
@@ -42,7 +42,7 @@ Altre funzionalità non sono state implementate (possibilità di terminare un’
 
 Inoltre abbiamo deciso di eliminare le due user stories riguardanti la cronologia delle operazioni, perché abbiamo notato che era molto più facile e intuitivo unirle all’agenda, e cioè alla lista delle operazioni.
 
-### Sprint retrospective 
+## Sprint retrospective 
 La filosofia di lavoro è rimasta pressoché invariata rispetto a quella dello sprint 1.
 Abbiamo deciso di organizzare il nostro lavoro integrando anche le project cards fornite da github, in modo da poter segnare i nostri progressi giorno per giorno (anche se abbiamo dovuto rifarle, per trovare un layout soddisfacente).
 
@@ -52,6 +52,6 @@ L’errore più grande che abbiamo commesso è stato il compilare il primo sprin
 
 In aggiunta, più di una volta ci è capitato di considerare una task conclusa, quando poi questa necessitava di ulteriori modifiche (spesso dovute al fatto di dover sistemare dei bug o delle dimenticanze).
 
-##### Propositi per lo Sprint #3
+#### Propositi per lo Sprint #3
 Migliorare ulteriormente l’interfaccia grafica, utilizzando vue invece che con html+js.
 Aggiungere la possibilità di commentare le operazioni (per permettere in questo modo una comunicazione tra dipendente e amministratore), inoltre aggiungere la possibilità di segnare come completata un’operazione prima della data di fine prevista.
