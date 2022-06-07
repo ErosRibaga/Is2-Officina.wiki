@@ -1,23 +1,23 @@
-# Gestore Officina
+# Gestionale Officina
 ## Membri: 
  - Eros Ribaga: 209197 ([ErosRibaga](https://github.com/ErosRibaga))
  - Roberto Cobbe: 209237 ([robertocobbe](https://github.com/robertocobbe))
  - Pierre Folgarait: 209801 ([PrNotGood](https://github.com/PrNotGood))
 
 ## Project idea
-#### Gestionale officina 
+### Gestionale officina 
 Software che permette al proprietario di un’officina e ai suoi dipendenti di organizzare il proprio lavoro.
 
 Il software è pensato per essere utilizzato all’interno di un’unica azienda, quindi non è possibile registrarsi autonomamente, ma un account admin preinserito avrà il compito di creare tutti gli altri utenti (amministratori e non) che andranno ad utilizzare il software.
-#### Ruoli
+### Ruoli
 Ci sono due tipi di account: 
 - admin
 - dipendente
 
-##### Admin
+#### Admin
 Può visualizzare, inserire, aggiornare ed eliminare operazioni, macchine, utenti e clienti
 (non può eliminare macchine con associate delle operazioni e utenti che possiedono delle macchine, in modo da evitare l’eliminazione di dati fondamentali per la consistenza del database, inoltre non può eliminare sè stesso). 
-##### Dipendente
+#### Dipendente
 Può solamente accedere all’agenda e visualizzare le operazioni a lui assegnate che siano in corso o terminate, e non gli è permesso visualizzare altri dati o modificare qualsiasi elemento del database.
 
 ## Links
