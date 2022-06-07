@@ -26,7 +26,7 @@ Può solamente accedere all’agenda e visualizzare le operazioni a lui assegnat
 - [Product Backlog](https://docs.google.com/spreadsheets/d/1Rxgqnzxd16mnJ1sWZQrAiKBwOcGFDVcsiDx-pP-A-rM/edit?usp=sharing)
 - [Test cases](https://docs.google.com/spreadsheets/d/19MlqyvTLdx1CqUNicrjoSXE3ONaJhCrCiQiiiuMgAec/edit?usp=sharing)
 - [Sprint Backlog #1](https://docs.google.com/spreadsheets/d/1rkIA3ZEr0E3BL5lHKXLemjICcBqCdUW0LpByOqcrnSA/edit?usp=sharing)
-- [Sprint Backlog #2]()
+- [Sprint Backlog #2](https://docs.google.com/spreadsheets/d/1P7sgF1koZF_ZzCQRpO5zt3x_52IoyU6YtM7V8vO18z0/edit?usp=sharing)
 
 ## Generale
 ### Organizzazione Repository 
