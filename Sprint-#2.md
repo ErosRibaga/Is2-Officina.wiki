@@ -11,6 +11,7 @@ Il goal di questo sprint sarà quello di creare una versione funzionante del sof
 Inoltre abbiamo aggiunto qualche funzionalità extra, quali:
 - poter visualizzare auto appartenenti ad un cliente
 - poter visualizzare operazioni effettuate da un utente
+
 Abbiamo aggiunto la possibilità di effettuare il logout dal sito, per potervi accedere con un altro account o semplicemente proteggere la privacy dell’utente
 
 
