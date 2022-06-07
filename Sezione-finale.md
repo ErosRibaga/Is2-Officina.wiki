@@ -36,3 +36,6 @@ L’architettura generale del progetto è uguale a quella spiegata durante le le
   - Fullcalendar
   - jQuery
 
+## Conclusione
+In conclusione ci riteniamo soddisfatti del risultato ottenuto, ognuno di noi ha dovuto modificare, almeno in parte, il suo stile di lavoro per adattarsi a quello del gruppo e soprattutto per integrare tecnologie nuove o poco utilizzate in precedenza. La nostra paura maggiore era quella di puntare ad un progetto troppo complesso e non riuscire a presentare una versione soddisfacente, ma limitandoci, soprattutto in fase di ideazione del progetto, siamo riusciti a concludere tutto ciò che ci eravamo prefissati entro i tempi prestabiliti.
+
